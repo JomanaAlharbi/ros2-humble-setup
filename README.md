@@ -4,7 +4,7 @@ This repository contains the setup notes, complete installation commands, and tr
 
 ---
 
-## 🛠️ Complete Installation Commands Used
+##  Complete Installation Commands Used
 
 Here are all the commands executed sequentially to install and set up ROS 2 Humble:
 
